@@ -29,21 +29,7 @@ export const voorstellingen : VoorstellingenPageProps[] = [
     },
      Voorwaarden: "Bevestigd, verplicht aankopen/verkopen van 2 tickets per danser." 
     },
-    {
-    Title: "Spotlight",
-    ImageURL: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZo_vqdQqJEjqoUhUrO6vB9aJYMiX7LagtHA&s",
-    Description: "Een semi-professionele dansvoorstelling in Brugge",
-    StartDate: new Date("2027-02-12"),
-    EndDate: new Date("2027-02-12"),
-    TicketURL: "https://spotlightevents.be/collections/all",
-    Locatie: {
-        Adres: "Vlamingstraat 29",
-        Stad: "Brugge",
-        Land: "België"
-    },
-     Voorwaarden: "Nog niet bevestigd."
-    }
-, 
+    
 {
     Title: "Elements Next Generation & Adults",
     ImageURL: "https://static.wixstatic.com/media/a448d6_4abd0b630b4844f183c9f33299dc9e83~mv2.jpg",
@@ -86,7 +72,7 @@ export const voorstellingen : VoorstellingenPageProps[] = [
         Stad: "Oosterzele",
         Land: "België"
         },
-      Voorwaarden: "Bevestigd. Tickets zijn te koop via de website van Dance Attack vanaf 26/10/2026"
+      Voorwaarden: "Bevestigd. Tickets zijn te koop via de website van Dance Attack vanaf 26/11/2026"
     },
 
     {
@@ -101,7 +87,7 @@ export const voorstellingen : VoorstellingenPageProps[] = [
         Stad: "Gent",
         Land: "België"
         },
-      Voorwaarden: "Nog niet bevestigd. Gratis toegang"
+      Voorwaarden: "Bevestigd. Gratis toegang"
     },
 
 ];
