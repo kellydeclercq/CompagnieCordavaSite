@@ -72,7 +72,7 @@ export const voorstellingen : VoorstellingenPageProps[] = [
         Stad: "Oosterzele",
         Land: "België"
         },
-      Voorwaarden: "Bevestigd. Tickets zijn te koop via de website van Dance Attack vanaf 26/11/2026"
+      Voorwaarden: "Bevestigd. Tickets zijn te koop via de website van Dance Attack vanaf 16/11/2026"
     },
 
     {
