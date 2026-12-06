@@ -81,13 +81,13 @@ export const voorstellingen : VoorstellingenPageProps[] = [
     Description: "VERWEVEN PADEN: een dansparcours doorheen het Galveston gebouw, geïnspireerd op het boek Zoektocht naar het verleden over adoptie, afkomst en identiteit.",
     StartDate: new Date("2027-02-07"),
     EndDate: new Date("2027-02-07"),
-    TicketURL: "Gratis toegang",
+    TicketURL: "Ter plekke aan te kopen.",
     Locatie: {
         Adres: "Hurstweg 8",
         Stad: "Gent",
         Land: "België"
         },
-      Voorwaarden: "Bevestigd. Gratis toegang"
+      Voorwaarden: "Bevestigd. Toegang €10,00"
     },
 
 ];
