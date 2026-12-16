@@ -68,8 +68,8 @@ export const voorstellingen : VoorstellingenPageProps[] = [
     EndDate: new Date("2027-02-28"),
     TicketURL: "https://www.danceattacbeersek.org",
     Locatie: {
-        Adres: "Sportstraat 3",
-        Stad: "Oosterzele",
+        Adres: "Vlamingveld 40",
+        Stad: "Jabbeke",
         Land: "België"
         },
       Voorwaarden: "Bevestigd. Tickets zijn te koop via de website van Dance Attack vanaf 16/11/2026"
